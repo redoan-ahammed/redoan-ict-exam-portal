@@ -16,7 +16,6 @@ A lightweight PHP online exam system for HSC and college students: MCQ exams, cr
 
 ## Notes
 - No student data, real passwords, or tokens are included in this package.
-- Developer portfolio: https://redoanahammedweb.blogspot.com/
 
 ## License
 MIT - see LICENSE.
