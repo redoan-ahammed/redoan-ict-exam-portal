@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /storage/
+Disallow: /includes/
+Disallow: /templates/
+Allow: /
+
+# Sitemap location
+Sitemap: https://rx100.unaux.com/sitemap.xml
