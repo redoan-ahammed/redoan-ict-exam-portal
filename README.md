@@ -16,7 +16,7 @@ A lightweight PHP online exam system for HSC and college students: MCQ exams, cr
 
 ## Notes
 - No student data, real passwords, or tokens are included in this package.
-- Live site: https://rx100.unaux.com
+- Developer portfolio: https://redoanahammedweb.blogspot.com/
 
 ## License
 MIT - see LICENSE.
